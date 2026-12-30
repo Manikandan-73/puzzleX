@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Deep burgundy parlor backdrop with rich radial lighting */
+.bg-burgundy-parlor {
+  background-color: #1f060b;
+  background-image:
+    radial-gradient(ellipse at 50% 30%, rgba(114, 24, 41, 0.48) 0%, rgba(56, 10, 19, 0.85) 55%, rgba(20, 4, 8, 1) 100%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 215, 170, 0.012) 0px,
+      rgba(255, 215, 170, 0.012) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+}
+
+/* Classic Mahogany wood surface */
+.wood-mahogany {
+  background-color: #4a1e16;
+  background-image:
+    linear-gradient(135deg, rgba(255, 210, 165, 0.09) 0%, transparent 45%, rgba(0, 0, 0, 0.35) 100%),
+    repeating-linear-gradient(
+      92deg,
+      rgba(28, 9, 6, 0.22) 0px,
+      rgba(28, 9, 6, 0.22) 3px,
+      rgba(92, 39, 28, 0.16) 3px,
+      rgba(92, 39, 28, 0.16) 11px,
+      rgba(45, 16, 11, 0.2) 11px,
+      rgba(45, 16, 11, 0.2) 19px
+    );
+}
+
+/* Dark Ebony wood sidebar / frame */
+.wood-ebony {
+  background-color: #170d0b;
+  background-image:
+    linear-gradient(180deg, rgba(255, 225, 185, 0.05) 0%, transparent 30%, rgba(0, 0, 0, 0.5) 100%),
+    repeating-linear-gradient(
+      88deg,
+      rgba(0, 0, 0, 0.28) 0px,
+      rgba(0, 0, 0, 0.28) 4px,
+      rgba(46, 24, 19, 0.18) 4px,
+      rgba(46, 24, 19, 0.18) 14px
+    );
+}
+
+/* Warm Oak wood finish */
+.wood-oak {
+  background-color: #6c4327;
+  background-image:
+    linear-gradient(135deg, rgba(255, 235, 195, 0.14) 0%, transparent 50%, rgba(30, 14, 4, 0.35) 100%),
+    repeating-linear-gradient(
+      92deg,
+      rgba(55, 30, 12, 0.18) 0px,
+      rgba(55, 30, 12, 0.18) 3px,
+      rgba(130, 86, 52, 0.15) 3px,
+      rgba(130, 86, 52, 0.15) 12px
+    );
+}
+
+/* Recessed inner puzzle board well */
+.wood-board-well {
+  background-color: #2b110d;
+  background-image:
+    radial-gradient(circle at 50% 45%, rgba(78, 31, 22, 0.45) 0%, rgba(25, 8, 6, 0.92) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 210, 170, 0.018) 0px,
+      rgba(255, 210, 170, 0.018) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+  box-shadow:
+    inset 0 6px 18px rgba(0, 0, 0, 0.78),
+    inset 0 0 0 1px rgba(212, 168, 83, 0.22),
+    0 12px 32px rgba(0, 0, 0, 0.65);
+}
+
+/* Wooden frame bevel */
+.wood-frame-border {
+  box-shadow:
+    inset 0 1px 1px rgba(255, 224, 180, 0.26),
+    inset 0 -3px 6px rgba(0, 0, 0, 0.6),
+    0 18px 45px rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(212, 168, 83, 0.26);
+}
+
+/* Circular metallic brushed pewter / brass button */
+.metallic-btn {
+  background: radial-gradient(circle at 32% 28%, #5b514c 0%, #2d2624 58%, #181312 100%);
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 240, 210, 0.42),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.75),
+    0 4px 10px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(212, 168, 83, 0.35);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.metallic-btn:hover {
+  border-color: rgba(243, 211, 139, 0.75);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 245, 220, 0.55),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.75),
+    0 6px 14px rgba(0, 0, 0, 0.7),
+    0 0 12px rgba(212, 168, 83, 0.24);
+}
+
+.metallic-btn:active {
+  transform: scale(0.94);
+}
+
+.metallic-btn-gold {
+  background: radial-gradient(circle at 32% 28%, #f3d38b 0%, #c69137 56%, #7d5314 100%);
+  color: #1f0a06;
+  box-shadow:
+    inset 0 1.5px 2px rgba(255, 252, 235, 0.75),
+    inset 0 -2px 4px rgba(60, 32, 4, 0.65),
+    0 5px 14px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 232, 175, 0.65);
+}
+
+/* Custom subtle scrollbars */
+.wooden-scroll::-webkit-scrollbar {
+  height: 7px;
+  width: 7px;
+}
+
+.wooden-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 5, 4, 0.55);
+  border-radius: 999px;
+}
+
+.wooden-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8b5a3c, #593221);
+  border-radius: 999px;
+  border: 1px solid rgba(212, 168, 83, 0.25);
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(243, 211, 139, 0.65);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(243, 211, 139, 0);
+  }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 1.5s infinite;
+}
